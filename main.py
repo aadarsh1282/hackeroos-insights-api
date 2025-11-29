@@ -11,10 +11,10 @@ app = FastAPI(
     version="1.0.0",
 )
 
-# 👇 CHANGE THIS to your real raw JSON URL
+# GitHub JSON with merged hackathons (updated by GH Actions)
 HACKATHONS_JSON_URL = os.getenv(
     "HACKATHONS_JSON_URL",
-    "https://raw.githubusercontent.com/aadarsh1282/your-hackathon-json-repo/main/hackathons.json"
+    "https://raw.githubusercontent.com/aadarsh1282/pika-bot/main/data/hackathons.json",
 )
 
 _CACHE: List[Dict[str, Any]] = []
